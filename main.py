@@ -10,7 +10,7 @@ TEXT = (
     "Top last, so it stays bright: 6 drops Sicilian orange, 5 bergamot.\n"
     "Fill to 10 ml with perfumer's alcohol, cap, invert 10 times.\n"
     "Rest 48 hours in a dark cupboard, shaking once a day; wear from day 3. "
-    "Patch-test first; keep off eyes and broken skin.\n"
+    "Two sprays last a workday. Patch-test first; keep off eyes.\n"
     "The trick: building base-to-top in the bottle, with lychee bridging "
     "rose to citrus, gives the polished patchouli-rose glow without the "
     "syrupy sweetness or a month of maceration."
